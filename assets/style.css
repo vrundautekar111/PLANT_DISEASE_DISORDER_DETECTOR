@@ -1,0 +1,293 @@
+
+/* ==========================================
+   FLORAAI - PROFESSIONAL AGRICULTURE UI
+========================================== */
+
+.stApp {
+    background: #F1F7F3;
+    color: #1D2939;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.block-container {
+    max-width: 1550px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background: #182333;
+    border-right: 1px solid #263A4A;
+}
+
+[data-testid="stSidebar"] * {
+    color: #DCE7F1;
+}
+
+.brand-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0 22px;
+}
+
+.brand-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #13B86B, #087A45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.brand-box h2 {
+    color: #27C77A;
+    font-size: 23px;
+    margin: 0;
+}
+
+.brand-box p {
+    color: #A6B6C7;
+    font-size: 11px;
+    margin: 2px 0;
+}
+
+.sidebar-bottom {
+    background: #233B37;
+    border-radius: 12px;
+    padding: 15px;
+    margin-top: 35px;
+    color: #7CE5AE;
+    font-size: 13px;
+}
+
+/* PAGE HEADER */
+
+.page-heading {
+    background: linear-gradient(115deg, #FFFFFF, #E4F6EA);
+    border: 1px solid #CDE8D5;
+    border-left: 5px solid #16A05A;
+    padding: 24px 28px;
+    border-radius: 16px;
+    margin-bottom: 26px;
+    box-shadow: 0 4px 15px rgba(24, 70, 45, 0.04);
+}
+
+.page-heading h1 {
+    color: #147B48;
+    font-size: 30px;
+    font-weight: 750;
+    margin: 0 0 8px;
+}
+
+.page-heading p {
+    color: #70817A;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* METRIC CARDS */
+
+.metric-card {
+    background: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #DCEAE0;
+    border-radius: 15px;
+    min-height: 135px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 14px rgba(20, 70, 40, 0.04);
+    transition: all 0.25s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(20, 70, 40, 0.10);
+}
+
+.metric-icon {
+    font-size: 24px;
+    margin-bottom: 7px;
+}
+
+.metric-card p {
+    color: #82918A;
+    font-size: 13px;
+    margin: 0;
+}
+
+.metric-card h2 {
+    color: #176B43;
+    font-size: 27px;
+    margin: 5px 0 0;
+    font-weight: 750;
+}
+
+/* WELCOME CARD */
+
+.welcome-card {
+    background: #FFFFFF;
+    border: 1px solid #DCEAE0;
+    border-radius: 16px;
+    padding: 25px;
+    min-height: 310px;
+    box-shadow: 0 4px 15px rgba(20, 70, 40, 0.05);
+}
+
+.welcome-card h2 {
+    color: #16834D;
+    font-size: 23px;
+}
+
+.welcome-card p,
+.welcome-card li {
+    color: #65766B;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* DIAGNOSIS CARD */
+
+.diagnosis-card {
+    background: linear-gradient(145deg, #202D3D, #182333);
+    border: 1px solid #354A59;
+    border-radius: 17px;
+    padding: 25px;
+    margin: 12px 0 20px;
+    box-shadow: 0 7px 20px rgba(18, 35, 48, 0.12);
+}
+
+.diagnosis-card h2 {
+    color: #FFFFFF;
+    font-size: 25px;
+    margin: 12px 0 6px;
+}
+
+.diagnosis-card h1 {
+    color: #37D98D;
+    font-size: 34px;
+    margin: 14px 0 0;
+}
+
+.diagnosis-card p {
+    color: #A9BBCB;
+    font-size: 13px;
+}
+
+.diagnosis-type {
+    color: #43D58E;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* BUTTONS */
+
+.stButton > button {
+    background: linear-gradient(110deg, #16A45B, #087C49);
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    min-height: 45px;
+    font-weight: 650;
+    transition: all 0.25s ease;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(110deg, #087C49, #065F3B);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(16, 140, 76, 0.20);
+}
+
+/* UPLOADER */
+
+[data-testid="stFileUploader"] {
+    background: #E4F4EA;
+    border: 2px dashed #54B77C;
+    border-radius: 16px;
+    padding: 16px;
+}
+
+/* IMAGES */
+
+[data-testid="stImage"] img {
+    border-radius: 13px;
+    transition: transform 0.25s ease;
+}
+
+[data-testid="stImage"] img:hover {
+    transform: scale(1.015);
+}
+
+/* DATA TABLES */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #DBE8DF;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 12px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #62756A;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #11834C;
+}
+
+/* EXPANDERS */
+
+[data-testid="stExpander"] {
+    background: #FFFFFF;
+    border: 1px solid #DCEAE0;
+    border-radius: 12px;
+}
+
+/* PROGRESS */
+
+.stProgress > div > div > div {
+    background: #19B66A;
+}
+
+/* FOOTER */
+
+.footer {
+    text-align: center;
+    border-top: 1px solid #DCE8E0;
+    margin-top: 40px;
+    padding: 25px;
+    color: #7A8D81;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+    .page-heading {
+        padding: 18px;
+    }
+
+    .page-heading h1 {
+        font-size: 23px;
+    }
+
+    .metric-card {
+        padding: 14px;
+    }
+
+    .diagnosis-card {
+        padding: 18px;
+    }
+}

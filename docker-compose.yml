@@ -1,0 +1,11 @@
+
+services:
+  floraai-dashboard:
+    build: .
+    container_name: floraai-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./models:/app/models
+      - ./database:/app/database
+    restart: unless-stopped

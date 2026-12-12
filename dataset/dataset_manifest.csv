@@ -1,0 +1,14 @@
+
+image_name,class_name,split
+Apple_scab_001.jpg,Apple___Apple_scab,train
+Apple_scab_002.jpg,Apple___Apple_scab,validation
+Apple_scab_003.jpg,Apple___Apple_scab,test
+Apple_healthy_001.jpg,Apple___healthy,train
+Apple_healthy_002.jpg,Apple___healthy,validation
+Apple_healthy_003.jpg,Apple___healthy,test
+Tomato_early_blight_001.jpg,Tomato___Early_blight,train
+Tomato_early_blight_002.jpg,Tomato___Early_blight,validation
+Tomato_early_blight_003.jpg,Tomato___Early_blight,test
+Tomato_healthy_001.jpg,Tomato___healthy,train
+Tomato_healthy_002.jpg,Tomato___healthy,validation
+Tomato_healthy_003.jpg,Tomato___healthy,test
