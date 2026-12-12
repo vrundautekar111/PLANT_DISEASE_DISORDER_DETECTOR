@@ -61,3 +61,6 @@ http://127.0.0.1:8000/docs
 ## Dashboard
 
 http://localhost:8501
+
+## Deployed Website
+ https://plant-disease-disorder-detector-1.onrender.com
