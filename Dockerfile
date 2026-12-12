@@ -35,4 +35,4 @@ RUN mkdir -p models database reports
 EXPOSE 10000
 
 # Start Streamlit dashboard on Render's assigned port
-CMD ["sh", "-c", "streamlit run app/streamlit_app.py --server.address=0.0.0.0 --server.port=${PORT:-10000} --server.headless=true --browser.gatherUsageStats=false"]
+CMD ["sh", "-c", "python -m streamlit run app/streamlit_app.py --server.address=0.0.0.0 --server.port=${PORT:-10000} --server.headless=true --browser.gatherUsageStats=false"]

@@ -1,0 +1,14 @@
+
+tensorflow
+streamlit
+numpy
+pandas
+pillow
+matplotlib
+scikit-learn
+opencv-python-headless
+plotly
+fastapi
+uvicorn
+python-multipart
+pydantic
