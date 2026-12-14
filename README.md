@@ -5,7 +5,7 @@ FloraAI is an AI-powered plant disease detection application that uses Deep Lear
 
 The application analyzes leaf images using a trained MobileNetV2 model and predicts the most likely disease category. It provides disease information, prediction confidence, and recommendations to help users understand potential plant health problems.
 
-### ✨ Key Features
+### ✨ Key Features 
 
 - 🌱 **AI-Based Disease Detection:** Predict plant disease categories from leaf images.
 - 🧠 **Deep Learning Model:** Uses MobileNetV2 with TensorFlow/Keras.
